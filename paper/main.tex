@@ -1,0 +1,316 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\Z}{\mathbb Z}
+\newcommand{\cinf}{C^\infty}\newcommand{\ccinf}{C_c^\infty}
+\newcommand{\hX}{\widehat X}\newcommand{\hP}{\widehat P}\newcommand{\tU}{\theta_U}\newcommand{\tV}{\theta_V}
+\newcommand{\im}{\operatorname{Im}}\newcommand{\re}{\operatorname{Re}}\newcommand{\dv}{\operatorname{div}}
+\newcommand{\bz}{\bar z}\newcommand{\dz}{\partial_z}\newcommand{\dzb}{\partial_{\bar z}}
+\emergencystretch=1.5em
+\title{\vspace{-14mm}Completeness of closed Lorentzian surfaces\\ and their wave operators}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 26 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $X$ be a closed surface. (1)~For every smooth Lorentzian metric on $X$, completeness of the lightlike geodesics implies completeness of all geodesics. Alfonso Romero and Miguel S\'anchez conjectured this for closed Lorentzian manifolds of every dimension. On surfaces lightlike, timelike and spacelike completeness are equivalent. (2)~Let $P$ be a formally self-adjoint differential operator of degree $2$ on $X$ whose principal symbol is Lorentzian, with arbitrary lower order terms. The Hamiltonian flow of its symbol is complete if and only if $P$ is essentially self-adjoint. Both hold if and only if each lightlike foliation, on a finite cover, has no closed leaf or only closed leaves; otherwise both deficiency indices are infinite. That lightlike completeness is equivalent to this condition is known, by Yves Carri\`ere, Luc Rozoy and Pierre Mounoud. Statement (2) confirms for all wave operators in dimension two a conjecture of Yves Colin de Verdi\`ere and Corentin Le Bihan, who proved it for generic and for conformally flat metrics on $2$-tori. (3)~We prove their conjecture for all operators of degree $2$ on the circle, without a condition on the zeros of the leading coefficient. For wave operators it fails in both directions from dimension three on, by a companion paper. (4)~For degenerate symbols it fails already on surfaces: we give two operators, one of them real, that are essentially self-adjoint and not complete. The main tool is Denjoy's inequality for circle diffeomorphisms.
+\end{abstract}
+
+\section{Introduction}
+\subsection{Two questions}
+\emph{Geodesics.} A closed Riemannian manifold is geodesically complete. A closed Lorentzian manifold need not be, and its lightlike, timelike and spacelike geodesics have to be looked at separately. Alfonso Romero and Miguel S\'anchez \cite{RoS} conjectured that for a closed Lorentzian manifold it is enough to look at the lightlike ones: if they are complete, then all geodesics are complete.
+
+\emph{Operators.} Let $X$ be a closed manifold with a smooth density, and let $P$ be a differential operator of degree $2$ on $X$ with smooth coefficients that is formally self-adjoint. $P$ is \emph{essentially self-adjoint} if its closure from $\cinf(X)$ is self-adjoint. Let $p=p_2+p_1$ be the sum of its principal and its sub-principal symbol, a real function on $T^*X$. $P$ is \emph{classically complete}, or just \emph{complete}, if every integral curve of the Hamiltonian vector field of $p$ on $T^*X$, for every value of $p$, is defined for all times. For the wave operator of a Lorentzian metric $p_1=0$ and $p$ is the dual metric, and this is geodesic completeness. Yves Colin de Verdi\`ere and Corentin Le Bihan \cite{CL} write: ``We will state a possible answer as the Conjecture 1.2. Let $P$ be a formally self-adjoint differential operator of degree $2$ on $\cinf(X)$ where $X$ is a closed smooth manifold equipped with a smooth density $|dx|$, classical and quantum completeness are equivalent.'' Quantum completeness is essential self-adjointness. (Conjecture 1.2 is the number in the journal; in the arXiv text it is Conjecture 1.1.)
+
+We answer both questions for closed surfaces, and the second one also for the circle.
+
+\subsection{Results}
+Let $g$ be a smooth Lorentzian metric on a closed connected surface $X$. At every point there are two lightlike lines. The choices of an order and of orientations of these two lines form a covering of $X$ of degree $8$. Let $\hX$ be one of its components, a regular covering of degree at most $8$. On $\hX$ the lightlike lines form two oriented foliations. Consider the following condition.
+\begin{itemize}\item[(L)] Each of the two lightlike foliations of $\hX$ has either no closed leaf or only closed leaves.\end{itemize}
+
+\begin{theorem}\label{geo} Let $(X,g)$ be a closed connected surface with a smooth Lorentzian metric. The following are equivalent: (a) all geodesics are complete; (b) all lightlike geodesics are complete; (c) all timelike geodesics are complete; (d) all spacelike geodesics are complete; (e) condition \textup{(L)}.
+\end{theorem}
+The equivalence of (b) and (e) is known, see Section~\ref{sec:known}. Condition (L) depends only on the conformal class of $g$, so all these kinds of completeness are conformally invariant on closed surfaces. For example, every metric that is conformal to a flat one is complete.
+
+\begin{theorem}\label{op} Let $X$ be a closed connected surface with a smooth density, and let $P$ be a formally self-adjoint differential operator of degree $2$ on $\cinf(X)$ whose principal symbol is $p_2(\xi)=g^{-1}(\xi,\xi)$ for a smooth Lorentzian metric $g$. The following are equivalent: (a) $P$ is classically complete; (b) $P$ is essentially self-adjoint; (c) condition \textup{(L)}. If they do not hold, both deficiency indices of $P$ are infinite.
+\end{theorem}
+The lower order terms of $P$ are arbitrary, and they have no influence. If $p_2$ is non-degenerate and definite, then $P$ is elliptic, and it is complete and essentially self-adjoint. So the conjecture of \cite{CL} is true on surfaces for all operators with non-degenerate principal symbol, in particular for all wave operators. In every dimension $\ge3$ it is false for wave operators in both directions \cite{C}. For wave operators it is therefore true for all closed manifolds of dimension $n$ if and only if $n\le2$.
+
+Every formally self-adjoint operator of degree at most $2$ on the circle $\R/\Z$ with the density $dx$ has the form
+\begin{equation}\label{circ} P=D\,a\,D-i\,b\,D-\tfrac i2b'+c,\qquad D=d/dx, \end{equation}
+with real smooth functions $a,b,c$; its symbol is $p=-a\xi^2+b\xi$. Let $Z=\{a=0\}$.
+\begin{theorem}\label{circle} For the operator (\ref{circ}) the following are equivalent: (a) $P$ is classically complete; (b) all integral curves with $p=0$ are complete; (c) $P$ is essentially self-adjoint; (d) $a'=0$ on $Z$, and $b=0$ on the topological boundary of $Z$.
+\end{theorem}
+
+In Theorem~\ref{op} the principal symbol has to be non-degenerate, and not even isolated exceptions are possible.
+\begin{theorem}\label{deg} \textup{(a)} On $(\R/\Z)^2$ with coordinates $(s,y)$ let $a=\sin^2(\pi s)+\sin^2(\pi y)$ and $P=\partial_s\,a\,\partial_s-i\,\partial_s$. \textup{(b)} On the sphere $S^2=\C\cup\{\infty\}$, $z=x+iy$, let
+\[ P=\dz\,z\,\dz+\dzb\,\bz\,\dzb=\tfrac12\bigl(\partial_x\,x\,\partial_x-\partial_y\,x\,\partial_y+\partial_x\,y\,\partial_y+\partial_y\,y\,\partial_x\bigr), \]
+acting on half-densities $u\,|dz|$. Both operators have real-analytic coefficients and are formally self-adjoint and essentially self-adjoint. Neither of them is classically complete. The operator in \textup{(b)} is real, so that $p_1=0$, and its principal symbol is Lorentzian outside the points $0$ and $\infty$.
+\end{theorem}
+With a smooth density $m^2|dz|^2$ on $S^2$ the operator $m^{-1}Pm$ on functions has the same properties as the operator in (b).
+
+\subsection{What was known}\label{sec:known}
+\emph{Lightlike geodesics.} Yves Carri\`ere and Luc Rozoy \cite{CR,CR2} studied Lorentzian $2$-tori by means of circle diffeomorphisms. We follow the reviews by Alfonso Romero (Zbl 0822.53036, Zbl 0911.53038). If the metric is lightlike complete, then both lightlike foliations are $C^0$-linearisable; if they are $C^1$-linearisable, then the metric is lightlike complete. If one foliation is by circles and the other one is the suspension of a circle diffeomorphism $\phi$, then the metric is lightlike complete if and only if $\phi$ is $C^0$-conjugate to a rotation, and it is complete if $\phi$ is $C^1$-conjugate to a rotation. Pierre Mounoud \cite{Mo} proved that a Lorentzian $2$-torus is lightlike complete if and only if its lightlike foliations are $C^0$-linearisable (Zbl 1066.53087, review by Marco Modugno). By Denjoy's theorem \cite{D} this is condition (L). So (b)$\Leftrightarrow$(e) in Theorem~\ref{geo} is known. We include a proof because the estimates are needed anyway.
+
+\emph{From lightlike to all geodesics.} According to the reviews the conjecture of \cite{RoS} is ``generically true'' for Lorentzian tori by the results of \cite{CR}, in the sense of measure theory, and ``it is argued where to find a counterexample to this conjecture''. Lilia Mehidi \cite{Me} writes in 2022: ``If we consider tori with one of the two null foliations by circles, then this is `generically true' [4], but there are arguments to think that maybe a counterexample can be found.'' For metrics with a Killing field there are the results of S\'anchez \cite{S1}; for surfaces with a complete Killing field and bounded curvature, closed or not, lightlike completeness implies completeness by \cite{Me}. Theorem~\ref{geo} says that on closed surfaces there is no counterexample. On non-compact spacetimes the three kinds of completeness are independent of each other; this is recalled in \cite{S2}. There it is also explained that lightlike completeness of a closed manifold is a conformal invariant, and it is asked whether a closed Lorentzian manifold that is conformal to one of constant curvature is complete. Constructions of incomplete Lorentzian tori are given in \cite{RoS2}.
+
+\emph{Operators.} The following cases of Theorems~\ref{op} and \ref{circle} are due to \cite{CL}. On the circle: all operators for which every zero of $a$ has finite order. On $2$-tori: if the metric is conformally flat, it is lightlike complete and its wave operator is essentially self-adjoint; the wave operator is neither complete nor essentially self-adjoint if there is a closed lightlike leaf whose holonomy is not tangent to the identity to infinite order, and by an argument of \'Etienne Ghys this holds for generic metrics. Essential self-adjointness is invariant under conformal changes of the metric, also by \cite{CL}. Kouichi Taira \cite{T} treated operators of real principal type of every order on the circle. For operators given by vector fields it is classical that essential self-adjointness sees only almost every integral curve, see \cite[Chapter~2]{AM}; this is what happens in Theorem~\ref{deg}. The companion paper \cite{C} contains the counterexamples in dimension $\ge3$ and left dimension two open.
+
+\emph{Limits of the search.} The search for earlier work covered zbMATH (among others the papers that cite \cite{CR}, \cite{Mo}, \cite{RoS} and \cite{CL}), titles and abstracts in DataCite (arXiv, Zenodo), recent arXiv listings and public repositories. The original texts of \cite{CR,CR2,Mo,RoS} were not available to us, and the statements about them follow the reviews. We make no claim of priority.
+
+\subsection{The reason}\label{sec:reason}
+Let one of the foliations be the suspension of a circle diffeomorphism $f$ with irrational rotation number, and follow a geodesic that moves along this foliation with a large covector $\xi$, of size $B_0$ at the start. For a lightlike geodesic $\xi$ is transported by the holonomy: after $k$ returns to a transversal its size is $B_0/(f^k)'(y)$, and the time that has passed is about $S_k/B_0$ with $S_k=\sum_{j<k}(f^j)'(y)$. By Denjoy's inequality $S_k\to\infty$ for every $y$. So lightlike geodesics are complete.
+
+A geodesic with $p=E\ne0$ drifts across the leaves. Moved back to the start by the holonomy, the drift during this time is about $ES_k/B_0^2$. It changes $\ln(f^k)'$ by at most a constant times $S_k\cdot|E|S_k/B_0^2=|E|\,t^2$, where $t=S_k/B_0$ is the time. The size $B_0$ has disappeared. During a short time, which depends on $E$ but not on $B_0$, the geodesic behaves like a lightlike one and remains regular. As this time is the same for all starting points, the geodesic can be continued for ever. The balance is exact: neither of the two effects wins by a power of $B_0$. This may be a reason why a counterexample looked possible.
+
+For the operator the same sums $S_{q}$, with $q$ a denominator of the rotation number, give the scale on which a function can be smoothed across the leaves so that the commutator with the derivative along the leaves stays bounded (Lemma~\ref{smooth}). If (L) fails, some closed leaf attracts its neighbours, $\sum_k(f^k)'(y)$ converges, and the leaves reach the closed leaf with infinite covector in finite time. A self-adjoint extension of the operator needs a boundary condition for each leaf of a circle of leaves, hence infinitely many conditions.
+
+\subsection{What is not shown}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{Degenerate symbols.} For operators on surfaces whose principal symbol degenerates somewhere we do not know whether completeness implies essential self-adjointness. Theorem~\ref{deg} concerns the other direction only.
+\item \emph{Higher dimension.} The conjecture of \cite{RoS} is treated here for surfaces only. In \cite{C} generic metrics in dimension $\ge3$ remain open for the conjecture of \cite{CL}.
+\item \emph{Self-adjoint extensions.} We only show that the deficiency indices are infinite if (L) fails. A geometric description of the extensions, one of the further questions in \cite{CL}, is not given.
+\item \emph{Regularity.} All data are smooth. We did not look for the smallest number of derivatives.
+\end{itemize}
+A closed Lorentzian surface contains closed timelike curves, so it is not a model of a physical spacetime.
+
+\section{The two foliations}
+\subsection{A frame}\label{sec:frame}
+Let $P$ be as in Theorem~\ref{op}. We work on $\hX$. There are smooth lightlike vector fields $U,V$ on $\hX$ that are independent at every point. In particular $\hX$ is orientable and has a vector field without zeros, so it is a torus. After multiplying $U$ by a function without zeros we have
+\[ p_2(\xi)=\xi(U)\,\xi(V). \]
+Let $\tU,\tV$ be the dual frame and $\nu=\tU\wedge\tV$. The map $u\mapsto u\,(\mu/|\nu|)^{1/2}$, where $\mu$ is the lifted density, is unitary from $L^2(\mu)$ to $L^2(|\nu|)$. It changes neither the symbol $p$ nor essential self-adjointness. So we use the density $|\nu|$. Write
+\[ [U,V]=\alpha U+\beta V. \]
+Then $d\tU=-\alpha\nu$, $d\tV=-\beta\nu$, $\dv V=\alpha$, $\dv U=-\beta$. The formal adjoints of the real operators $U,V$ are $V^*=-V-\alpha$, $U^*=-U+\beta$, and
+$V^*U-U^*V=[U,V]-\alpha U-\beta V=0$.
+So $V^*U=U^*V$ is real and symmetric, with principal symbol $\xi(U)\xi(V)$. Hence there are a real vector field $W=w_1U+w_2V$ and a real function $c_0$ with
+\begin{equation}\label{P} \hP=V^*U-i\,(W+\tfrac12\dv W)+c_0,\qquad p=\xi(U)\xi(V)+\xi(W), \end{equation}
+where $\hP$ is the lifted operator. A direct computation gives a smooth complex function $c$ with
+\begin{equation}\label{fac} \hP=(V^*-iw_1)(U+iw_2)+c=(U^*-iw_2)(V+iw_1)+\bar c . \end{equation}
+For the wave operator $W=0$, and then $p=p_2$. The integral curves of $p_2$ project to the geodesics with affine parameter; $p>0$, $p<0$ and $p=0$, $\xi\neq0$, are the timelike, spacelike and lightlike ones, up to the choice of the sign of the metric. Completeness is the same on $X$ and on the finite covering $\hX$.
+
+Put $A=\xi(U)+w_2$ and $B=\xi(V)+w_1$. Then $p=AB-w_1w_2$, and an integral curve $(x(t),\xi(t))$ of $p$ satisfies $x'=B\,U+A\,V$ and
+\begin{equation}\label{B} B'=\beta B^2+\alpha AB+B\,(Uw_1-Vw_2-\alpha w_2-\beta w_1)+V(w_1w_2), \end{equation}
+because $\{\xi(V),\xi(U)\}=\xi([U,V])$ with the sign for which $f'=\{f,p\}$. There is a similar equation for $A$ with $U$ and $V$ exchanged. If $W=0$, (\ref{B}) reads $B'=\beta B^2+\alpha E$ with $E=p$.
+
+For a positive function $r$ on (a part of) $\hX$ let $G=B/r$. From $r'=B\,Ur+A\,Vr$ and (\ref{B}),
+\begin{equation}\label{G} G'=\frac{B^2(\beta r-Ur)}{r^2}-AB\,\frac{Vr}{r^2}+\frac{\alpha AB+B(\cdots)+V(w_1w_2)}{r}. \end{equation}
+Here $AB=E+w_1w_2$ is bounded along the curve. The first term has the weight $B^2$. It is small if $r$ is almost invariant along $U$ in the following sense: $L_U(r\,\tV)=(Ur-\beta r)\,\tV$.
+
+\subsection{Three types}
+\begin{lemma}\label{types} For the foliation by the integral curves of $U$ on the torus $\hX$ exactly one of the following holds.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item[\textup{(I)}] There is no closed leaf. Then there is an orientation preserving smooth diffeomorphism $f$ of the circle $\R/\Z$ with irrational rotation number such that, up to a diffeomorphism, $\hX=\{(s,y):s\in\R,\ y\in\R/\Z\}/(s+1,y)\sim(s,f(y))$ and $U=\kappa\,\partial_s$ with a function $\kappa>0$.
+\item[\textup{(II)}] All leaves are closed. Then the same is true with $f=\mathrm{id}$.
+\item[\textup{(III)}] There are a closed leaf $\gamma$ and a transversal $[0,y_1]$ that starts at a point of $\gamma$ such that the holonomy $f$ of $\gamma$, in one of the two directions, satisfies $0<f(y)<y$ for $0<y\le y_1$.
+\end{itemize}
+\end{lemma}
+\begin{proof} If there is no closed leaf, there is a closed transversal that meets every leaf, and all leaves return to it \cite[Chapter~14]{KH}. The return map $f$ preserves the orientation because $\hX$ and the foliation are oriented, and it has no periodic point. This gives (I).
+
+If all leaves are closed, the holonomy $f$ of a leaf is an increasing germ for which every point is periodic; so $f=\mathrm{id}$. Then the space of leaves is a circle. After multiplying $U$ by a positive function its flow is a free action of the circle on $\hX$, and an oriented circle bundle over the circle is trivial. This gives (II).
+
+In the remaining case let $K$ be the union of the closed leaves, $\emptyset\ne K\neq\hX$. \emph{$K$ is closed.} Let $x_i\in K$ converge to $x$ and suppose that the leaf $L$ of $x$ is not closed. A closed leaf is not contractible, otherwise $U$ would have a zero in the disc that it bounds. Cut $\hX$ along a closed leaf. By the theorem of Poincar\'e and Bendixson in this annulus $L$ spirals towards a closed leaf $\delta$. Let $h$ be the holonomy of $\delta$ on this side. There is a point $y\in L$ of the transversal with $0<h(y)<y$. The same inequality holds for all $y'$ near $y$, the iterates $h^k(y')$ decrease, and the leaf of $y'$ is not closed. But the leaves of $x_i$ with large $i$ contain such points $y'$. This is a contradiction.
+
+Now take a point of the boundary of $K$. It lies on a closed leaf $\gamma'$. On a small transversal the points of $K$ near $\gamma'$ are exactly the fixed points of the holonomy $h$ of $\gamma'$: if $h(y)\ne y$, then the iterates of $y$ under $h$ or under $h^{-1}$ are monotone and stay in the transversal, and the leaf is not closed. On at least one side there are points with $h(y)\neq y$ arbitrarily near to $\gamma'$. Take a maximal interval of such points. The end that is nearer to $\gamma'$ is a fixed point; let $\gamma$ be the leaf through it. On the interval $h(y)-y$ has one sign, and with $f=h$ or $f=h^{-1}$ we get (III).
+\end{proof}
+Condition (L) says that (III) does not occur for either of the two foliations.
+
+\subsection{Densities that are almost invariant}
+\begin{lemma}\label{dens} In the cases \textup{(I)} and \textup{(II)} there are smooth functions $r_n\ge n$ on $\hX$, $n=1,2,\dots$, and a constant $C$ that does not depend on $n$, with
+\[ |Ur_n-\beta r_n|\le C,\qquad |Vr_n|\le C\,r_n^2 . \]
+\end{lemma}
+\begin{proof} Case (I). Let $q_1<q_2<\cdots$ be the denominators of the continued fraction of the rotation number, $V_0$ the total variation of $\ln f'$, and $M=\max(1,\sup|f''/f'|)$. Denjoy's inequality \cite{D} says
+\[ |\ln(f^{q_n})'|\le V_0 \quad\text{on }\R/\Z, \text{ for all } n. \]
+(For Denjoy's theorem see also \cite[Chapter~12]{KH}. Here is a short proof of the inequality. Let $\varphi=\ln f'$, $q=q_n$, and let $\sigma$ be the invariant probability measure of $f$. The rotation number differs by less than $1/q^2$ from a fraction with denominator $q$ in lowest terms. So the points $f(y),\dots,f^q(y)$ lie one in each of $q$ consecutive arcs of $\sigma$-measure $1/q$ that begin at $y$, and $|\sum_{j=1}^q\varphi(f^j(y))-q\int\varphi\,d\sigma|\le V_0$. The sum is $\ln(f^q)'$ at the point $f(y)$. As $(f^q)'$ has the mean value $1$, $q\,|\int\varphi\,d\sigma|\le V_0$. This holds for all $n$, so $\int\varphi\,d\sigma=0$.)
+Let $S_n=\sum_{0\le k<q_n}(f^k)'$ and $f^*S_n=(S_n\circ f)f'=\sum_{1\le k\le q_n}(f^k)'$. Then:
+\begin{align}
+& f^*S_n-S_n=(f^{q_n})'-1,\qquad |f^*S_n-S_n|\le e^{V_0}+1; \label{S1}\\
+& S_n\ge e^{-V_0}\,\#\{j:q_j<q_n\}\ \longrightarrow\ \infty\ \text{ uniformly}; \label{S2}\\
+& |S_n'|\le M\,S_n^2,\qquad |(f^*S_n)'|\le M\,(f^*S_n)\,S_n. \label{S3}
+\end{align}
+(\ref{S2}) follows from Denjoy's inequality for the terms $k=q_j$. For (\ref{S3}) note that $(f^k)''=(f^k)'\sum_{j<k}\bigl(\tfrac{f''}{f'}\circ f^j\bigr)(f^j)'$, so $|(f^k)''|\le M\,(f^k)'\,S_n$ for $k\le q_n$.
+
+Let $h(s)$ be a smooth function that is $0$ near $s=0$ and $1$ near $s=1$. Put
+\[ R_n(s,y)=(1-h(s))\,S_n(y)+h(s)\,f^*S_n(y)\quad(0\le s\le1),\qquad R_n(s+1,y)=R_n(s,f(y))f'(y). \]
+Then the $1$-form $R_n\,dy$ is well defined and smooth on $\hX$. By (\ref{S1}) and (\ref{S3}) $|\partial_sR_n|\le C$ and $|\partial_yR_n|\le CR_n^2$; here we use that $S_n$ and $f^*S_n$ are comparable by (\ref{S1}), because both are bounded below by a positive constant. As $\tV(U)=0$, we have $\tV=e\,dy$ with a function $e$ without zeros. Let $r_n=R_n/|e|$, so that $R_n\,dy=\pm r_n\tV$. Then
+\[ \pm(Ur_n-\beta r_n)\,\tV=L_U(R_n\,dy)=\kappa\,(\partial_sR_n)\,dy, \]
+which gives the first claim, and $|Vr_n|\le C(|\partial_sR_n|+|\partial_yR_n|+R_n)\le Cr_n^2$ is the second one. By (\ref{S2}) $r_n\to\infty$ uniformly; pass to a subsequence. Case (II): take $f=\mathrm{id}$ and $S_n=R_n=C'n$.
+\end{proof}
+
+\section{Integral curves}
+\subsection{Condition (L) implies completeness}\label{sec:compl}
+Assume (L), and let $P$ be as in Theorem~\ref{op}. We show that $P$ is classically complete. Fix the value $E$ of $p$. Take $r=r_n$ from Lemma~\ref{dens} in (\ref{G}). As $r_n\ge1$ and $|AB|\le|E|+C$, all terms are bounded by $C_E(1+G^2)$: the first one by $CB^2/r_n^2=CG^2$, the second one by $C(|E|+C)$, the third one by $C(|E|+1+|G|)$. So
+\begin{equation}\label{Ric} |G'|\le C_E\,(1+G^2)\qquad\text{with a constant $C_E$ that does not depend on $n$.} \end{equation}
+Let $T=\pi/(8C_E)$. Let $t_0$ be a time at which an integral curve with $p=E$ is defined. Choose $n\ge|B(t_0)|$. Then $|G(t_0)|\le1$, and by (\ref{Ric}) $|\arctan G(t)|\le\frac\pi4+\frac\pi8$ for $|t-t_0|\le T$, as long as the curve is defined. So $B$ remains bounded on this interval. The same argument with the foliation of $V$ shows that $A$ remains bounded, after replacing $C_E$ by the larger one of the two constants. So the covector $\xi$ remains in a compact set, and the curve is defined on $[t_0-T,t_0+T]$. As $T$ does not depend on $t_0$, it is defined for all times. \qed
+
+\subsection{If (L) fails}\label{sec:inc}
+Suppose that (L) fails, and let $P$ be as in Theorem~\ref{op}. We show that for every $E\in\R$ there is an integral curve with $p=E$ that is not complete. By symmetry we may assume that the foliation of $U$ is of type (III). If the holonomy $f$ belongs to the direction $-U$, replace $U,V,w_1,w_2$ by $-U,-V,-w_1,-w_2$. Near $\gamma$, on the side of the transversal, there are coordinates $(s,y)$, $0\le s\le1$, $0\le y\le y_1$, with $(1,y)\sim(0,f(y))$ and $U=\kappa\partial_s$, $\kappa\ge\kappa_0>0$. The closed leaf $\gamma$ is $y=0$. Put $T_j=(f^{j+1}(y_1),f^j(y_1)]$. These intervals are disjoint and fill $(0,y_1]$, so
+\begin{equation}\label{sum}\textstyle\sum_{j\ge0}|T_j|=y_1<\infty. \end{equation}
+Let $M_1=\sup|f''/f'|$. For $y,y'\in T_0$ we have $|\ln(f^j)'(y)-\ln(f^j)'(y')|\le\sum_{i<j}M_1|f^i(y)-f^i(y')|\le M_1y_1$. As $(f^j)'$ takes the value $|T_j|/|T_0|$ somewhere in $T_0$, this gives with $C=e^{M_1y_1}$
+\begin{equation}\label{dist} C^{-1}|T_j|/|T_0|\le(f^j)'\le C|T_j|/|T_0|\ \text{ on }T_0,\qquad |(f^j)''|\le M_1(f^j)'\sum_{i<j}(f^i)'\le C'(f^j)'. \end{equation}
+
+Choose a smooth function $\theta$ on $(0,y_1]$ with $\theta'<0$ and $\theta(f(y))=\theta(y)+1$. The form $\theta'(y)\,dy$ is invariant under the identification, vanishes on $U$ and is closed. So $\theta'(y)\,dy=\pm r\,\tV$ with a function $r>0$, and $L_U(r\tV)=0$, that is,
+\[ Ur=\beta r . \]
+From $\theta'\circ f^j\cdot(f^j)'=\theta'$ on $T_0$ and (\ref{dist}) we see that $r$ is comparable to $1/|T_j|$ for $y\in T_j$. Differentiating once more, $|\theta''|\le C\theta'^2$, hence $|Vr|\le Cr^2$. The function $\Theta=s+\theta(y)$ is well defined near $\gamma$ on this side, tends to infinity at $\gamma$, and satisfies $U\Theta=\kappa$ and $|V\Theta|\le Cr$.
+
+In (\ref{G}) with this $r$ the first term vanishes. As $r\ge c>0$, $|G'|\le C(1+|G|)$ with $C$ depending on $E$. Start at a point with $\Theta\ge\theta(y_1)+2$, with $G=G_0>0$ large, that is $B=G_0r$, and with $A=(E+w_1w_2)/B$, so that $p=E$. There is a time $t_*>0$, independent of $G_0$, such that $\frac12G_0-1\le G\le2G_0+1$ for $0\le t\le t_*$, as long as the curve is defined and stays in the region. Then $|A|\le C/(Gr)$, and
+\[ \Theta'=\kappa B+A\,V\Theta\ \ge\ \kappa_0Gr-C/G\ \ge\ \tfrac14\kappa_0G_0\,r \]
+for large $G_0$. So $\Theta$ increases and the curve stays in the region. For $y\in T_j$ the value $\Theta$ lies in $[\theta(y_1)+j,\theta(y_1)+j+2]$, and there $1/r\le C|T_j|$. By (\ref{sum}) $\Theta$ becomes infinite after a time of at most
+\[ \int\frac{4\,d\Theta}{\kappa_0G_0\,r}\ \le\ \frac C{G_0}\sum_j|T_j|\ =\ \frac{Cy_1}{G_0}\ <\ t_* , \]
+if $G_0$ is large. Then $y\to0$ and $B=Gr\to\infty$. The curve is not complete. \qed
+
+\begin{proof}[Proof of Theorem~\ref{geo}] Let $P$ be the wave operator of $g$; then $W=0$, $p=p_2$, and $p=E$ is constant along geodesics. By Section~\ref{sec:compl}, (e) implies (a), and (a) implies (b), (c) and (d). If (e) fails, Section~\ref{sec:inc} with $E=0$, $E>0$ and $E<0$ gives an incomplete lightlike, timelike and spacelike geodesic (for $E=0$ note that $B\ne0$). So each of (b), (c), (d) implies (e).
+\end{proof}
+Sections~\ref{sec:compl} and \ref{sec:inc} also prove (a)$\Leftrightarrow$(c) in Theorem~\ref{op}. If (L) fails, the incomplete curves of Section~\ref{sec:inc} fill a non-empty open subset of $T^*X$, because the constants are uniform for $E$ in a bounded set.
+
+\section{Operators on surfaces}
+\subsection{Smoothing across the leaves}
+\begin{lemma}\label{smooth} Let the foliation of $U$ be of type \textup{(I)} or \textup{(II)}, let $w$ be a smooth real function on $\hX$, $u\in L^2(\hX)$, and suppose that $F:=(U+iw)u$ lies in the Sobolev space $H^1(\hX)$. Then there are smooth functions $u_n$ with $u_n\to u$ in $L^2$ and $(U+iw)u_n\to F$ in $H^1$.
+\end{lemma}
+\begin{proof} After dividing by $\kappa$ we may assume $U=\partial_s$. A function on $\hX$ is a function $u(s,y)$ with $u(s+1,\cdot)=\Phi\,u(s,\cdot)$, where $\Phi g=g\circ f$. Norms on $\hX$ are computed over $0\le s\le1$. We use $S=S_n$ and $\tilde S=f^*S_n$ from the proof of Lemma~\ref{dens}; in case (II) $f=\mathrm{id}$, $S=n$, $M=1$. For large $n$ we have $\frac12S\le\tilde S\le2S$. In this proof $C$ does not depend on $n$.
+
+\emph{The operators $J_n$.} Let $\rho\ge0$ be smooth, even, with support in $(-1,1)$ and $\int\rho=1$. Let $K_0=12M$. Let $R:\R/\Z\to\R/(K_0q_n\Z)$ be a diffeomorphism with $R'=K_0S$ (in case (II) $q_n=n$), and
+\[ (J_ng)(y)=\int\rho\bigl(R(y)-R(y')\bigr)\,g(y')\,R'(y')\,dy' , \]
+a convolution in the coordinate $R$. The operator $\Phi J_n\Phi^{-1}$ has the same form with $\tilde R=R\circ f$, $\tilde R'=K_0\tilde S$.
+
+(J0) \emph{If $|R(y)-R(y')|\le1$ or $|\tilde R(y)-\tilde R(y')|\le1$, then $|y-y'|\le1/(2MS(y))$, and $S(y),S(y'),\tilde S(y')$ are comparable with fixed constants.} By (\ref{S3}) $1/S$ has the Lipschitz constant $M$, and $1/\tilde S$ has $2M$. So at distance at most $1/(2MS(y))$ from $y$ the function $S$ is at least $\frac23S(y)$, and the integral of $R'$ over an interval of this length next to $y$ is at least $K_0/(3M)=4$. In the same way the integral of $\tilde R'$ over an interval of length $1/(4M\tilde S(y))\le1/(2MS(y))$ is at least $K_0/(6M)=2$.
+
+(J1) \emph{$J_n$ is bounded on $L^2$ and on $H^1$, uniformly in $n$, and $J_n\to1$ strongly on $L^2$. The same holds for $\Phi J_n\Phi^{-1}$.} On $L^2$ this is Schur's test with (J0). Integration by parts in $y'$ gives $\partial_yJ_ng=L_n\partial_yg$, where $L_n$ has the kernel $\rho(R(y)-R(y'))R'(y)$, and Schur's test applies again. Finally $J_n1=1$ and $S_n\to\infty$ uniformly, so $J_ng\to g$ uniformly for continuous $g$.
+
+(J2) \emph{Let $K_n=\Phi J_n\Phi^{-1}-J_n$. Then $\partial_yK_n$ is bounded on $L^2$ uniformly in $n$.} The kernel of $\partial_yK_n$ is
+\[ \rho'(\tilde R(y)-\tilde R(y'))\,\tilde R'(y)\tilde R'(y')-\rho'(R(y)-R(y'))\,R'(y)R'(y'). \]
+By (\ref{S1}) $|\tilde R'-R'|\le C$. So the two arguments of $\rho'$ differ by at most $C|y-y'|\le C/S(y)$, and the products $\tilde R'(y)\tilde R'(y')$ and $R'(y)R'(y')$, which are at most $CS(y)^2$, differ by at most $CS(y)$. Hence the kernel is at most $CS(y)$ and vanishes for $|y-y'|>C/S(y)$, and Schur's test applies. This is the decisive use of Denjoy's inequality in this proof.
+
+(J3) \emph{For a smooth function $w(y)$ the operators $\partial_y[w,J_n]$ and $\partial_y[w,\Phi J_n\Phi^{-1}]$ are bounded on $L^2$ uniformly in $n$.} The kernel of the first one is $w'(y)\rho R'(y')+(w(y)-w(y'))\rho'R'(y)R'(y')$, of size at most $CS(y)$ on the same set.
+
+\emph{End of the proof.} Let $J(s)=(1-h(s))J_n+h(s)\Phi J_n\Phi^{-1}$ for $0\le s\le1$, with $h$ as in the proof of Lemma~\ref{dens}, and $J(s+1)=\Phi J(s)\Phi^{-1}$. This defines an operator $J=J^{(n)}$ on functions on $\hX$, with
+\[ (\partial_s+iw)Ju=JF+h'K_nu+i[w,J]u\qquad(0\le s\le1). \]
+\emph{The right side is bounded in $H^1(\hX)$ uniformly in $n$.} For the derivative in $y$ this is (J1) for $JF$, (J2) for $K_nu$ and (J3) for $[w,J]u$. The derivative in $s$ of the right side is
+\[ J\,\partial_sF+h'K_nF+h''K_nu+h'K_n\partial_su+i[\partial_sw,J]u+ih'[w,K_n]u+i[w,J]\partial_su , \]
+and $\partial_su=F-iwu$ is in $L^2$; so it is bounded in $L^2$ by (J1).
+By (J1) $J^{(n)}u\to u$ in $L^2$. Hence $(\partial_s+iw)J^{(n)}u\to F$ as distributions, and, being bounded in $H^1$, weakly in $H^1$. For fixed $n$ the operator $J$ is smoothing in $y$, and $u,\partial_su,\partial_s^2u=\partial_s(F-iwu)$ are in $L^2$. So $J^{(n)}u\in H^2(\hX)$. The pairs $(v,(U+iw)v)$ with $v\in H^2(\hX)$ form a linear subspace of $L^2\times H^1$. Its closure is weakly closed (Mazur), so it contains $(u,F)$. As $U+iw:H^2\to H^1$ is continuous and $\cinf(\hX)$ is dense in $H^2(\hX)$, the lemma follows.
+\end{proof}
+
+\subsection{Condition (L) implies essential self-adjointness}\label{sec:esa}
+It is enough to show that $\hP$ is essentially self-adjoint. For if $u,Pu\in L^2(X)$, lift $u$ to $\hX$, approximate it there in the graph norm by smooth functions, and take the average over the group of the covering.
+
+Let $u\in L^2(\hX)$ with $\hP u\in L^2(\hX)$. The cones $\{\xi(U)=0\}$ and $\{\xi(V)=0\}$ in $T^*\hX\setminus0$ are closed and disjoint. Let $A_1$ be a pseudodifferential operator of order $0$ whose symbol is $1$ near the first cone and $0$ near the second one, $A_2=1-A_1$ and $u_j=A_ju$. The commutator $[\hP,A_1]$ has order $1$, and its symbol lives in a closed cone where $\hP$ is elliptic. There $u$ is microlocally in $H^2$. So $[\hP,A_1]u\in H^1$ and $\hP u_1,\hP u_2\in L^2$. Let $F=(U+iw_2)u_1$. By (\ref{fac})
+\[ (V^*-iw_1)F=\hP u_1-c\,u_1\in L^2 . \]
+Near the cone $\{\xi(V)=0\}$ the function $u_1$ is microlocally smooth, and so is $F$. Away from this cone $V^*-iw_1$ is elliptic. So $F\in H^1(\hX)$. By Lemma~\ref{smooth} there are smooth $v_n\to u_1$ in $L^2$ with $(U+iw_2)v_n\to F$ in $H^1$. Then $\hP v_n=(V^*-iw_1)(U+iw_2)v_n+cv_n\to\hP u_1$ in $L^2$. For $u_2$ use the second form in (\ref{fac}) and Lemma~\ref{smooth} for the foliation of $V$. So $u$ is in the domain of the closure of $\hP$. \qed
+
+\subsection{If (L) fails: a flux through a closed leaf}\label{sec:flux}
+Let the foliation of $U$ be of type (III). We use the notation of Section~\ref{sec:inc}. We choose the transversal $s=0$ as an integral curve of $V$ and $y$ as its parameter, so that $V=\pm\partial_y$ on it. Let $C_j$ be the closed curve that consists of the piece $\{0\le s\le1,\,y=f^j(y_1)\}$ of a leaf and of $T_j$, and let $D_j$ be the closed annulus between $\gamma$ and $C_j$. For $g\in\ccinf(T_0)$ with support in the interior of $T_0$, let $v$ be the solution of
+\[ (U+iw_2)v=0\ \text{ on }D_0\setminus\gamma,\qquad v=g\ \text{ on }T_0 . \]
+It is obtained by going along the leaves, which spiral towards $\gamma$. As $w_2$ is real, $|v|$ is constant along the leaves, and $|v|\le\sup|g|$. Let $\zeta$ be a smooth cut-off function, $1$ near $\gamma$ and $0$ near $C_0$, and put $v_g=\zeta v$ on $D_0\setminus\gamma$ and $v_g=0$ elsewhere.
+
+\emph{Step 1: $v_g$ is in the domain of $\hP^*$.} Let $F=(U\zeta)\,v$, a smooth function with support in the open annulus. Then $(U+iw_2)v_g=F$ on $\hX$ in the sense of distributions: there is no part on $\gamma$, because the flux of $U$ through $C_j$ is the integral of $\tV$, which is zero on the piece of the leaf and $O(|T_j|)\to0$ on $T_j$. By (\ref{fac}) $\hP v_g=(V^*-iw_1)F+cv_g$ is bounded.
+
+\emph{Step 2: the boundary form.} For $v,v'\in D(\hP^*)$ let $\omega(v,v')=\langle\hP^*v,v'\rangle-\langle v,\hP^*v'\rangle$. For functions $v=v_g$, $v'=v_{g'}$ Green's formula on the complement of $D_j$, with $i_U\nu=\tV$ and $i_V\nu=-\tU$ and with both forms of (\ref{fac}), gives
+\[ \omega(v,v')=\pm\lim_{j\to\infty}\int_{C_j}\Bigl(v\,\overline{(V+iw_1)v'}\;\tV+(U+iw_2)v\;\overline{v'}\;\tU\Bigr). \]
+Near $\gamma$ the second term is zero, and $\tV=0$ on the piece of the leaf. On $T_j$ we have $\overline{Vv'}\,\tV=d\overline{v'}$, and the term with $w_1$ is $O(|T_j|)$. So $\omega(v,v')=\pm\lim_j\int_{T_j}v\,d\overline{v'}$. On $T_0$ we have $v\circ f^j=e^{-i\tau_j}g$ with $\tau_j=\sum_{i<j}\tau\circ f^i$ and $\tau(y)=\int_0^1(w_2/\kappa)(s,y)\,ds$, a smooth real function on $[0,y_1]$. Integrals of $1$-forms do not change under pull-back by $f^j$. So
+\[ \int_{T_j}v\,d\overline{v'}=\int_{T_0}\bigl(g\,d\overline{g'}+i\,\tau_j'\,g\,\overline{g'}\,dy\bigr),\qquad \int_{T_0}|\tau_j'|\,dy\le\sup|\tau'|\sum_{i<j}|T_i|\le Cy_1 . \]
+Hence there is a constant $C$ that does not depend on $g$ with
+\begin{equation}\label{om} \Bigl|\,\omega(v_g,v_g)\mp\int_{T_0}g\,d\bar g\,\Bigr|\le C\sup|g|^2,\qquad \omega(v_g,v_{g'})=0\ \text{ if $g,g'$ have disjoint supports.} \end{equation}
+
+\emph{Step 3: many functions.} Let $a_1,\dots,a_N$ be real functions in $\ccinf(T_0)$, not zero, with disjoint supports, and $g_k=a_k(y)e^{imy}$ with $m\in\R$. Then $\int g_k\,d\bar g_k=-im\int a_k^2$. By (\ref{om}), for large $m$ one of the two forms $\pm i\omega$ is positive definite on the span of $v_{g_1},\dots,v_{g_N}$, and for large $-m$ it is negative definite. By von Neumann $D(\hP^*)$ is the direct sum of the domain of the closure and of $\ker(\hP^*\mp i)$, and $-i\,\omega(v,v)=2\|v_+\|^2-2\|v_-\|^2$ for the components $v_\pm$ of $v$ in these two kernels. So both deficiency indices of $\hP$ are at least $N$, for every $N$.
+
+\emph{Step 4: from $\hX$ to $X$.} Let $\Gamma$ be the group of the covering $\hX\to X$. It acts freely, commutes with $\hP$ and preserves the density $|\nu|$. For $q\in\Gamma$ write $q_*v=v\circ q^{-1}$. The function $V_g=\sum_{q\in\Gamma}q_*v_g$ comes from a function on $X$ in the domain of $P^*$, and the boundary form of $P$ is $|\Gamma|^{-1}$ times the one of $\hP$. We have $\omega(V_g,V_g)=|\Gamma|\sum_q\omega(v_g,q_*v_g)$. We show that the terms with $q\ne1$ vanish if the supports are small enough, and also $\omega(v_g,q_*v_{g'})=0$ for two functions $g,g'$ from Step~3 with disjoint supports.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \emph{$q\gamma\ne\gamma$ is a leaf of the same foliation.} Then $\gamma$ and $q\gamma$ are disjoint. If the annulus $D_0$ is chosen small, the supports of $v_g$ and $q_*v_{g'}$ are disjoint, and the form is zero.
+\item \emph{$q\gamma$ is a leaf of the other foliation.} Then $q$ exchanges the foliations. As $p_2$ and $p_1$ are invariant, $q_*U=mV$, $q_*V=m^{-1}U$ and $q_*(U+iw_2)q_*^{-1}=m\,(V+iw_1)$ with a function $m$ without zeros. So $F=(U+iw_2)v_g$ and $F'=(V+iw_1)q_*v_{g'}$ are both smooth on $\hX$, and with (\ref{fac}) $\langle\hP^*v_g,q_*v_{g'}\rangle=\langle F,F'\rangle+\langle cv_g,q_*v_{g'}\rangle=\langle v_g,\hP^*q_*v_{g'}\rangle$.
+\item \emph{$q\gamma=\gamma$, and $q$ exchanges the two sides of $\gamma$.} The two functions live on different sides, and the form is zero.
+\item \emph{$q\gamma=\gamma$, and $q$ preserves the sides.} Then $q$ acts on the leaves in $D_0\setminus\gamma$ near $\gamma$, which form a circle, the quotient of $(0,y_1]$ by $f$. If $q$ maps a leaf to itself, then $q$ has a fixed point on this leaf, because the leaf is diffeomorphic to $\R$ and $q$ has finite order. So $q=1$. Therefore the elements $q\neq1$ of this kind act on the circle of leaves without fixed points. Choose the supports of $g_1,\dots,g_N$ so small that all their images under these finitely many $q$ are disjoint. Then the two functions have disjoint supports near $\gamma$, and the form is zero by Step~2.
+\end{itemize}
+So $\omega(V_{g_k},V_{g_l})=|\Gamma|\,\omega(v_{g_k},v_{g_l})$, and Step~3 applies on $X$. Both deficiency indices of $P$ are infinite. \qed
+
+This completes the proof of Theorem~\ref{op}.
+
+\section{The circle}
+In this section $D=d/dx$ and $P$ is the operator (\ref{circ}). Along the integral curves of $p=-a\xi^2+b\xi$
+\begin{equation}\label{cflow} x'=-2a\xi+b,\qquad \xi'=a'\xi^2-b'\xi,\qquad x'^2=b^2-4ap . \end{equation}
+
+\emph{(d) implies (a).} In the interior of $Z$ we have $x'=b$, $\xi'=-b'\xi$, and $b=0$ at the ends of each component of the interior; these curves are complete. (If $Z$ is the whole circle, they are complete as well.) On the boundary of $Z$ $a=a'=b=0$, so $x$ is constant and $\xi'=-b'\xi$. Let $I$ be a component of $\{a\ne0\}$ and $e$ an end of $I$. There $|a|\le C|x-e|^2$ and $|b|\le C|x-e|$, so $|x'|\le C_E|x-e|$ on $p=E$ by (\ref{cflow}). So $x$ remains in a compact part of $I$ during a bounded time. There $\xi$ is bounded because $a\neq0$ and $p=E$. If $Z$ is empty, the last argument suffices.
+
+\emph{(a) implies (b)} trivially.
+
+\emph{(b) implies (d).} If $a(e)=0$, $a'(e)\ne0$ and $b(e)=0$, then $x=e$, $\xi'=a'(e)\xi^2-b'(e)\xi$ is a solution with $p=0$ that becomes infinite. Now let $b(e)\ne0$ for a boundary point $e$ of $Z$. Either $e$ is an end of a component of $\{a\ne0\}$, or it is a limit of such ends. As $b$ is continuous, there are in both cases a component $I$ and an end $e'$ of $I$ with $b(e')\neq0$. On the curve $\xi=b/a$ over $I$ we have $p=0$ and $x'=-b$. So $x$ reaches $e'$ in finite time, forwards or backwards, and $|\xi|=|b/a|\to\infty$.
+
+\emph{(d) implies (c).} If $Z$ is empty, $P$ is elliptic. Let $Z\ne\emptyset$ and let $u\in L^2$ satisfy $Pu=\lambda u$ as a distribution, $\im\lambda\neq0$. We show $u=0$.
+
+\emph{Step 1: $u=0$ on every component $I$ of $\{a\neq0\}$.} Let $a>0$ on $I$ (otherwise take $-P$), and let $\delta$ be the distance to the ends of $I$. As $a=a'=b=0$ at the ends, $a\le C\delta^2$, $|a'|\le C\delta$, $|b|\le C\delta$. Let $\chi=\chi_n$ be $0$ for $\delta\le e^{-2n}$, $1$ for $\delta\ge e^{-n}$ and linear in $\ln\delta$ between, so that $|\chi'|\le1/(n\delta)$. In $I$ the function $u$ is smooth. Multiply the equation by $\psi\bar u$ with $\psi=a\chi^2/\delta^2$, integrate, and take the real part. The term with $b'$ is imaginary, and
+\[ \int a\psi\,|u'|^2\le\int(a|\psi'|+\psi|b|)\,|u|\,|u'|+C\|u\|^2 . \]
+Here $(a\psi)^{1/2}=a\chi/\delta$, and
+\[ a|\psi'|\le\frac{a\chi}\delta\Bigl(\frac{|a'|\chi}\delta+\frac{2a|\chi'|}\delta+\frac{2a\chi}{\delta^2}\Bigr)\le C(a\psi)^{1/2},\qquad \psi|b|=\frac{a\chi}\delta\cdot\frac{\chi|b|}\delta\le C(a\psi)^{1/2}. \]
+So $\int a^2\chi_n^2|u'|^2/\delta^2\le C\|u\|^2$ with $C$ independent of $n$, that is, $au'/\delta\in L^2(I)$. Now multiply the equation by $\chi_n\bar u$ and take the imaginary part:
+\[ |\im\lambda|\int\chi_n|u|^2\le\int|\chi_n'|\bigl(a|u||u'|+\tfrac12|b||u|^2\bigr)\le\frac Cn\bigl(\|u\|\,\|au'/\delta\|+\|u\|^2\bigr)\to0. \]
+
+\emph{Step 2: $u=0$ on every component $I$ of the interior of $Z$.} There $P=-i(bD+\frac12b')+c$. If $Z$ is not the whole circle, $b=0$ at the ends of $I$. With $\chi_n$ as before, but for this $I$, $\chi_nu$ is a limit in the graph norm of functions in $\ccinf(I)$ (Friedrichs). So $\im\lambda\,\|\chi_nu\|^2=\im\langle ib\chi_n'u,\chi_nu\rangle$, and $|b\chi_n'|\le C/n$. If $Z$ is the whole circle, take $\chi=1$.
+
+\emph{Step 3.} So $u$ lives on the boundary $Z_0$ of $Z$, which may have positive measure. As distributions
+\[ Pu=D^2(au)-D(a'u)-iD(bu)+\tfrac i2b'u+cu , \]
+and $au=a'u=bu=0$ almost everywhere, because $a=a'=b=0$ on $Z_0$. At every point of $Z_0$ that is not isolated in $Z_0$ also $b'=0$. So $Pu=cu=\lambda u$ with real $c$, and $u=0$.
+
+\emph{(c) implies (d).} Suppose that (d) fails. We give elements of the domain of $P^*$ on which $P^*$ is not symmetric. Let $\chi$ be a cut-off function with small support that is $1$ near the point in question, which we call $0$.
+
+\emph{Case A: $a(0)=b(0)=0$, $a'(0)\ne0$.} Let $u=\chi1_{x>0}$ and $w=\chi\ln|x|$. As $a\,\delta_0=b\,\delta_0=0$, $Pu$ is bounded. As $a/x$ and $b/x$ are smooth near $0$, $aDw$ has a bounded derivative and $bDw$ is bounded near $0$, so $Pw\in L^2$. Green's formula on $x>\varepsilon$ gives
+\[ \langle P^*u,w\rangle-\langle u,P^*w\rangle=\lim_{\varepsilon\to0}\bigl(a(\varepsilon)/\varepsilon+i\,b(\varepsilon)\ln\varepsilon\bigr)=a'(0)\ne0. \]
+
+\emph{Case B: $b(0)\ne0$ and $0$ is an end of a component $I$ of $\{a\ne0\}$,} say $I$ lies to the right of $0$. If (d) fails and Case A does not occur, there is such a point, as in the proof of (b)$\Rightarrow$(d). Let $S'=b/a$ on $I$, and $u=\chi1_{x>0}e^{iS}$. For smooth $v$ one finds
+\[ P(ve^{iS})=\bigl(D\,a\,Dv+i\,b\,Dv+\tfrac i2b'v+cv\bigr)e^{iS}\quad\text{on }I. \]
+So $Pu$ is bounded on $I$ near $0$. There is no part at the point $0$: for $u_\varepsilon=1_{x>\varepsilon}u$ the additional terms are $(au'-ibu)(\varepsilon)\,\delta_\varepsilon=0$ and $D(a(\varepsilon)u(\varepsilon)\delta_\varepsilon)\to0$. So $u$ is in the domain of $P^*$, and Green's formula on $x>\varepsilon$ gives
+\[ \langle P^*u,u\rangle-\langle u,P^*u\rangle=-\lim_{\varepsilon\to0}\bigl(2ia\im(u'\bar u)-ib|u|^2\bigr)(\varepsilon)=-i\,b(0)\ne0. \]
+This proves Theorem~\ref{circle}. The proof uses no normal form at the zeros of $a$, which is not available at zeros of infinite order. \qed
+
+\section{Degenerate symbols}
+\subsection{Proof of Theorem~\ref{deg} (a)}
+The symbol is $p=-a(s,y)\,\sigma^2+\sigma$ with dual variables $(\sigma,\eta)$. On the circle $y=0$ we have $y'=0$ and $\eta'=a_y\sigma^2=0$. On the curve $\sigma=1/a(s,0)=1/\sin^2(\pi s)$ over this circle $p=0$ and $s'=-2a\sigma+1=-1$. So $s$ reaches $0$ in finite time and $\sigma\to\infty$: $P$ is not classically complete.
+
+Let $u\in L^2$, $Pu=\lambda u$, $\im\lambda\ne0$. There is no derivative in $y$ in $P$. Testing with products $\varphi(s)\psi(y)$, with $\varphi$ in a countable dense set, we see that for almost every $y$ the function $u(\cdot,y)$ satisfies $P_yu(\cdot,y)=\lambda u(\cdot,y)$ on the circle, where $P_y$ is $P$ with $y$ fixed. For $y\ne0$ the function $a(\cdot,y)$ is positive, $P_y$ is elliptic and symmetric, and $u(\cdot,y)=0$. So $u=0$. \qed
+
+\subsection{Proof of Theorem~\ref{deg} (b)}
+Let $T=\dz\,z\,\dz$. For the density $|dz|^2=dx\,dy$ its formal adjoint is $\overline T=\dzb\,\bz\,\dzb$, and $T\overline T=\overline TT$, because $T$ contains only holomorphic and $\overline T$ only antiholomorphic terms. So $P=T+\overline T$ is real and formally self-adjoint. In the coordinate $\zeta=1/z$ a half-density $u|dz|=w|d\zeta|$ has $u=\zeta\bar\zeta w$, and a short computation gives $T=\partial_\zeta\,\zeta^3\,\partial_\zeta+\zeta$. So the coefficients are real-analytic on $S^2$. The principal symbol of $P$ is $-\frac12\bigl(x(\xi^2-\eta^2)+2y\,\xi\eta\bigr)$. The determinant of this quadratic form is $-\frac14(x^2+y^2)$, so it is Lorentzian on $\C\setminus\{0\}$, and it vanishes at $0$ and at $\infty$.
+
+\emph{Not complete.} Over $x=y=0$ with $\eta=0$ the equations are $x'=y'=\eta'=0$ and $\xi'=\frac12\xi^2$. So $\xi$ becomes infinite in finite time. (With $\vartheta=\frac12(\xi-i\eta)$ all integral curves over $\C$ are $\vartheta(t)=\vartheta_0/(1-t\vartheta_0)$, $z(t)=z_0(1-t\vartheta_0)^2$. The incomplete ones are those with $\eta=0\neq\xi$, a set of measure zero.)
+
+\begin{lemma}\label{cut} Let $u\in L^2(\C)$ and suppose that $Tu$, as a distribution on $\C\setminus\{0\}$, is in $L^2(\C)$. Then there are $u_n\in\ccinf(\C\setminus\{0\})$ with $u_n\to u$ and $Tu_n\to Tu$ in $L^2$. The same is true for $\overline T$.
+\end{lemma}
+\begin{proof} Let $z=e^{t+i\varphi}$ and $\mathcal D=z\dz=\frac12(\partial_t-i\partial_\varphi)$. Then $T=z^{-1}\mathcal D^2$. With $H=\mathcal D^2u$ we have $\|Tu\|^2=\int|H|^2dt\,d\varphi$ and $\|u\|^2=\int e^{2t}|u|^2dt\,d\varphi$. $T$ is elliptic outside $0$, so $u$ is in $H^2$ locally there. For a function $\chi=\chi(t)$
+\[ T(\chi u)=\chi\,Tu+z^{-1}\bigl(\chi'\,\mathcal Du+\tfrac14\chi''u\bigr),\qquad \|T(\chi u)-\chi Tu\|^2\le C\int\bigl(|\chi'|^2|\mathcal Du|^2+|\chi''|^2|u|^2\bigr)dt\,d\varphi. \]
+\emph{$t\to+\infty$.} For $t>0$ $u$ is in $L^2(dt\,d\varphi)$, and by elliptic estimates for $\mathcal D^2$ on cells of length $1$ so is $\mathcal Du$ for $t>1$. With $\chi$ cut off between $L$ and $2L$ the error tends to $0$.
+
+\emph{$t\to-\infty$.} Write $u=\sum_ku_k(t)e^{ik\varphi}$ and $v=\mathcal Du$, so that $(\partial_t+k)u_k=2v_k$ and $(\partial_t+k)v_k=2H_k$. For $k=0$: $|v_0|\le C(1+|t|)^{1/2}$ and $|u_0|\le C(1+|t|)^{3/2}$. For $k\ge1$: $u_k$ is the sum of the solution given by integration from $-\infty$, whose norm in $L^2(dt)$ is at most $4k^{-2}\|H_k\|$, and of $(c_1+c_2t)e^{-kt}$; as $e^tu_k$ is in $L^2$ near $-\infty$, $c_1=c_2=0$. For $k\le-1$: integrate from $t=0$ downwards, with kernels bounded by $e^{-|k||t-t'|}$; the norms of $u_k$ and $v_k$ on $t<0$ are at most $C(\|H_k\|+|u_k(0)|+|v_k(0)|)$, which is square summable because $u$ is in $H^2$ near $t=0$. Together
+\[ \int_{-2L<t<-L}|\mathcal Du|^2\,dt\,d\varphi\le CL^2,\qquad \int_{-2L<t<-L}|u|^2\,dt\,d\varphi\le CL^4 . \]
+Let $\chi$ be cut off between $-2L$ and $-L$ with $|\chi'|\le C/L$ and $|\chi''|\le C/L^2$. Then $T(\chi u)$ remains bounded in $L^2$ as $L\to\infty$.
+
+With both cut-offs we obtain functions $u_L\in H^2$ with compact support in $\C\setminus\{0\}$, which are limits of functions in $\ccinf(\C\setminus\{0\})$ in the graph norm of $T$, with $u_L\to u$ and $Tu_L$ bounded, hence $Tu_L\to Tu$ weakly. A closed subspace is weakly closed, so $(u,Tu)$ is in the closure of the graph. The case of $\overline T$ follows by complex conjugation.
+\end{proof}
+
+\emph{Essentially self-adjoint.} Let $N$ be the closure of $T$ on $\ccinf(\C\setminus\{0\})$. There $\|Tu\|=\|\overline Tu\|$, because $T$ and $\overline T$ commute and are formal adjoints of each other. By Lemma~\ref{cut} for $\overline T$, the adjoint $N^*$ is the closure of $\overline T$ on $\ccinf(\C\setminus\{0\})$. So $D(N^*)=D(N)$ and $\|N^*u\|=\|Nu\|$: $N$ is a normal operator. By the spectral theorem $N+N^*$ on $D(N)$ has a self-adjoint closure. If $u_n\in\ccinf(\C\setminus\{0\})$ converges to $u$ in the graph norm of $N$, then also in the one of $N^*$. So $N+N^*$ is contained in the closure of $P$ on $\ccinf(\C\setminus\{0\})$, and $P$ is essentially self-adjoint there. Then it is also essentially self-adjoint on the larger space of all smooth half-densities on $S^2$, on which it is symmetric. \qed
+
+\begin{remark} In both parts the incomplete integral curves form a set of measure zero, and the operator does not see them. In Theorem~\ref{op} this cannot happen: there incomplete curves always come with an open set of incomplete curves.
+\end{remark}
+
+\section*{Programs and assistance}
+The proofs are by hand and do not use a computer. The program \texttt{identities.py} checks the algebraic identities with exact symbolic computation: the frame formulas (\ref{P})--(\ref{G}), the identities for circle maps behind (\ref{S1}) and (\ref{S3}), the kernel identity in (J1), the formulas of Section~5, and $T\overline T=\overline TT$, the form of $T$ at infinity and the vector field over $0$ in Section~6. It contains controls, wrong versions of some identities, which it has to reject. The estimates are not checked by a program.
+
+AI tools were used for assistance in all parts of this work: finding and writing the proofs, the program, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}
+\bibitem{AM} R.~Abraham, J.~E.~Marsden, Foundations of Mechanics, second edition, Benjamin/Cummings 1978.
+\bibitem{C} A.~Canli, Classical and quantum completeness on closed manifolds: neither implies the other, preprint, version 2.0, 2026, \url{https://github.com/arhancanli/quantavane-classical-quantum-completeness}.
+\bibitem{CR} Y.~Carri\`ere, L.~Rozoy, Compl\'etude des m\'etriques lorentziennes de $T^2$ et diff\'eomorphismes du cercle, Bol.\ Soc.\ Brasil.\ Mat.\ (N.S.)\ 25 (1994) 223--235.
+\bibitem{CR2} Y.~Carri\`ere, L.~Rozoy, Compl\'etude des deux-tores lorentziens, S\'em.\ Th\'eor.\ Spectr.\ G\'eom.\ (Grenoble) 12 (1993--1994) 19--24.
+\bibitem{CL} Y.~Colin de Verdi\`ere, C.~Le Bihan, On essential-selfadjointness of differential operators on closed manifolds, Ann.\ Fac.\ Sci.\ Toulouse Math.\ (6) 31 (2022) 1287--1302, arXiv:2004.06937.
+\bibitem{D} A.~Denjoy, Sur les courbes d\'efinies par les \'equations diff\'erentielles \`a la surface du tore, J.\ Math.\ Pures Appl.\ (9) 11 (1932) 333--375.
+\bibitem{KH} A.~Katok, B.~Hasselblatt, Introduction to the Modern Theory of Dynamical Systems, Cambridge University Press 1995.
+\bibitem{Me} L.~Mehidi, Maximal simply connected Lorentzian surfaces with a Killing field and their completeness, Math.\ Z.\ 301 (2022) 739--780, arXiv:2001.03149.
+\bibitem{Mo} P.~Mounoud, Compl\'etude et flots nul-g\'eod\'esibles en g\'eom\'etrie lorentzienne, Bull.\ Soc.\ Math.\ France 132 (2004) 463--475.
+\bibitem{RoS} A.~Romero, M.~S\'anchez, On the completeness of geodesics obtained as a limit, J.\ Math.\ Phys.\ 34 (1993) 3768--3774.
+\bibitem{RoS2} A.~Romero, M.~S\'anchez, New properties and examples of incomplete Lorentzian tori, J.\ Math.\ Phys.\ 35 (1994) 1992--1997.
+\bibitem{S1} M.~S\'anchez, Structure of Lorentzian tori with a Killing vector field, Trans.\ Amer.\ Math.\ Soc.\ 349 (1997) 1063--1080.
+\bibitem{S2} M.~S\'anchez, On the completeness of trajectories for some mechanical systems, in: Geometry, Mechanics, and Dynamics, Fields Inst.\ Commun.\ 73, Springer 2015, 343--372, arXiv:1303.6150.
+\bibitem{T} K.~Taira, Equivalence of classical and quantum completeness for real principal type operators on the circle, Trans.\ Amer.\ Math.\ Soc.\ 379 (2026) 4809--4841, arXiv:2004.07547.
+\end{thebibliography}
+\end{document}
